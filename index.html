@@ -1,1 +1,70 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kookie AI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h2>💜 Kookie AI</h2>
+<p>AI VIDEO STUDIO</p>
+</header>
+
+<main>
+<h1>Bring Your Ideas to Life ✨</h1>
+<p>Turn your imagination into amazing videos.</p>
+
+<section>
+<h2>Create Your Video</h2>
+
+<div class="tabs">
+<button id="textTab" class="active">Text to Video</button>
+<button id="imageTab">Image to Video</button>
+</div>
+
+<label for="prompt">Describe your video</label>
+<textarea id="prompt" placeholder="A beautiful sunset over the ocean..."></textarea>
+
+<div id="imageUpload" hidden>
+<label for="imageInput">Upload an image</label>
+<input type="file" id="imageInput" accept="image/*">
+<img id="imagePreview" hidden alt="Preview">
+</div>
+
+<label for="duration">Duration</label>
+<select id="duration">
+<option value="5">5 seconds</option>
+<option value="10">10 seconds</option>
+<option value="15">15 seconds</option>
+</select>
+
+<label for="style">Video style</label>
+<select id="style">
+<option>Cinematic</option>
+<option>Anime</option>
+<option>Realistic</option>
+<option>3D Animation</option>
+<option>Cartoon</option>
+</select>
+
+<button id="generateBtn">✨ Generate Video</button>
+<p id="status"></p>
+</section>
+
+<section>
+<h2>Your Video Preview 🎬</h2>
+<div id="videoArea">
+Your generated video will appear here.
+</div>
+<a id="downloadBtn" hidden download="kookie-video.mp4">Download Video</a>
+</section>
+</main>
+
+<footer>Made with 💜 by Kookie AI</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
